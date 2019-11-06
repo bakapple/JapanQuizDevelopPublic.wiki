@@ -1,0 +1,4 @@
+Welcome to the JapanQuizDevelopPublic wiki!
+
+こちらは日本オタクのための日本人によるゲーム開発プロジェクトです。
+過度な期待はしやがらないでくだものやさい！
