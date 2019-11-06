@@ -21,3 +21,9 @@ https://youtu.be/Xzh3pmcNaEc
 #ゲーム仕様0.1
 
 https://github.com/bakapple/JapanQuizDevelopPublic/issues/2
+
+#対応環境
+
+-最近のiPhone
+
+-最近のAndroid
