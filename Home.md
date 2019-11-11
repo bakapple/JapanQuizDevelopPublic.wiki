@@ -5,6 +5,8 @@ Welcome to the JapanQuizDevelopPublic wiki!
 
 タイトルは仮題「Quiz of the Nippon」
 
+=>Master of the 日本~日本好きなオタクのための爆笑というかクスッと笑えるクイズ~企画書
+
 日本好きな外国のジャパニーズオタクに向けた日本語習得しつつのサブカルまじりのクイズゲーム。
 ふざけた問題にふざけた回答があり、正解しなくてもおもしろいセリフが返ってくるゲーム。
 
